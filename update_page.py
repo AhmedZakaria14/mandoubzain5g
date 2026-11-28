@@ -14,7 +14,7 @@ content = content.replace('src="./', 'src="../')
 # 2. Update SEO
 # Canonical URL
 content = content.replace('<link rel="canonical" href="https://mandoubzain5g.com/">', 
-                         '<link rel="canonical" href="https://mandoubzain5g.com/mandoub1">')
+                         '<link rel="canonical" href="https://mandoubzain5g.com/mandoub1/">')
 
 # Title and Meta Description (Minor improvements for uniqueness)
 content = content.replace('<title>مندوب زين فى الرياض | باقات 5G وفايبر بأفضل الأسعار</title>', 
@@ -23,10 +23,10 @@ content = content.replace('مندوب زين المعتمد في الرياض. �
                          'احصل على أفضل عروض زين 5G وفايبر في الرياض مع المندوب المباشر. تركيب فوري، راوتر مجاني، وتغطية ممتازة لكافة أحياء الرياض.')
 
 # Update Schema.org URL
-content = content.replace('"url": "https://mandoubzain5g.com/"', '"url": "https://mandoubzain5g.com/mandoub1"')
+content = content.replace('"url": "https://mandoubzain5g.com/"', '"url": "https://mandoubzain5g.com/mandoub1/"')
 
 # Update Open Graph
-content = content.replace('property="og:url" content="https://mandoubzain5g.com/"', 'property="og:url" content="https://mandoubzain5g.com/mandoub1"')
+content = content.replace('property="og:url" content="https://mandoubzain5g.com/"', 'property="og:url" content="https://mandoubzain5g.com/mandoub1/"')
 
 # 3. Add some SEO keywords specifically for this page
 if '</head>' in content:

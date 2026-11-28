@@ -45,3 +45,23 @@ test('www and other alternate public ports redirect to HTTPS without a port', as
     assert.equal(target.search, new URL(source).search);
   }
 });
+
+
+test('legacy contact and landing-page URLs redirect directly to their sitemap destinations', async () => {
+  const pairs = [
+    ['/contactط', '/contact'],
+    ['/تواصل-معنا.html', '/contact'],
+    ['/mandoub1', '/mandoub1/'],
+    ['/mandoub1/index.html', '/mandoub1/'],
+    ['/mandoub2', '/mandoub2/'],
+    ['/mandoub2/index.html', '/mandoub2/'],
+  ];
+
+  for (const [source, target] of pairs) {
+    const response = await worker.fetch(new Request(`https://mandoubzain5g.com:8443${source}?utm_source=test`), {
+      ASSETS: { fetch() { throw new Error('must redirect first'); } },
+    });
+    assert.equal(response.status, 301);
+    assert.equal(response.headers.get('Location'), `https://mandoubzain5g.com${target}?utm_source=test`);
+  }
+});

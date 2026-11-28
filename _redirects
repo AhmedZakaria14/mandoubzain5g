@@ -1,6 +1,8 @@
 /index.html / 301
 /about.html /about 301
 /contact.html /contact 301
+/contactط /contact 301
+/contact%D8%B7 /contact 301
 /باقات.html /باقات 301
 /روابط-اخرى.html /روابط-اخرى 301
 /pages/ما-هى-باقات-نت-زين.html /pages/ما-هى-باقات-نت-زين 301
@@ -16,8 +18,8 @@
 /blog/مودم-زين-5G-كل-ما-تحتاج-معرفته.html /blog/مودم-زين-5G-كل-ما-تحتاج-معرفته 301
 /تواصل-معنا.html /contact 301
 /%D8%AA%D9%88%D8%A7%D8%B5%D9%84-%D9%85%D8%B9%D9%86%D8%A7.html /contact 301
-/mandoub1/index.html /mandoub1 301
-/mandoub2/index.html /mandoub2 301
+/mandoub1/index.html /mandoub1/ 301
+/mandoub2/index.html /mandoub2/ 301
 /nasharhubinternet.html /nasharhubinternet 301
 /nasharhubinternet/ /nasharhubinternet 301
 /nasharhubinternet/index.html /nasharhubinternet 301
